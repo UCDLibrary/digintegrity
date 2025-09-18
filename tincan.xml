@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Digital Integrity in Your Professional Life</name>
+      <description lang="en-US">In this unit you will learn about the importance of preserving your digital integrity in the workplace. This will include understanding the necessity to credit work that you did not create, reviewing various concepts of intellectual property law, and addressing key considerations for the use of artificial intelligence. By the end of this tutorial you will be set for success to engage with and relay information in an ethical manner.&lt;br&gt;&lt;strong&gt;By the end of this 15-minute tutorial, you will be able to:&lt;/strong&gt;&lt;ol&gt;&lt;li aria-level=&#34;1&#34; dir=&#34;ltr&#34;&gt;Define the concept of digital integrity and recognise its significance.&lt;/li&gt;&lt;li aria-level=&#34;1&#34; dir=&#34;ltr&#34;&gt;Identify the different aspects of intellectual property and determine how you can make use of the materials you find or publish online.&lt;/li&gt;&lt;li aria-level=&#34;1&#34; dir=&#34;ltr&#34;&gt;Analyse the potential ethical impacts of using artificial intelligence tools.&lt;/li&gt;&lt;/ol&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/NgBJCyePq4pISHUloStV3KO9HEtzGtVw" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Welcome /blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/fOXjiMUIrCl5WsvorNCQEO4UDlROHGfa" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">What is Digital Integrity?/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/rNcPkt4YXCNgDmiseqYTKOgJqp3FjKQ1" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Crediting Your Sources/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/dDNGr7lkJTLvVa0gBhztvPIsaqLwtYWL" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Intellectual Property/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/HlK2oc8rgvFl6aBVSgEytjDvqV4uF1Az" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Artificial Intelligence/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/miU2OfY7D4olJhm9MN3xGJ1Lnlr1FKUq" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Integrity in Online Spaces/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/L7ONklt2Ab58PmEP4uaOZZ6oc2RdltNk" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Summary/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/pDWNFoEhzIKxKM4pDGPLY22ueB2_X7Wg" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Integrity in your Professional Life Quiz/quiz</name>
+      <description lang="en-US">Congratulations, you have completed the tutorial on Digital Integrity in Your Professional Life. There will now be a short quiz to review what you learned. You must achieve a score of 100% to pass the quiz. You can retake the quiz as many times as you need.</description>
+    </activity>
+                                  
+<activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/pDWNFoEhzIKxKM4pDGPLY22ueB2_X7Wg/cl154yurr00a0266m6dfqxr8r" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or False: One must only reference work produced by others when in University and not in the workplace.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl154yurs00a2266md3udev40</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl154yurs00a1266mz7v4c35x</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_cl154yurs00a2266md3udev40</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/pDWNFoEhzIKxKM4pDGPLY22ueB2_X7Wg/cl1545jrz001k266mkke9je63" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">At which stage does work under copyright enter the public domain?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl15497v2001s266m6dgqmf43</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl1545jrz001l266mehpu9b9w</id>
+    <description lang="en-US">Never</description>
+  </component>
+    <component>
+    <id>choice_cl1545jrz001m266mxxtmip1o</id>
+    <description lang="en-US">70 years after the author&amp;#39;s death</description>
+  </component>
+    <component>
+    <id>choice_cl15497v2001s266m6dgqmf43</id>
+    <description lang="en-US">It depends on the jurisdiction and the work in question.</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/pDWNFoEhzIKxKM4pDGPLY22ueB2_X7Wg/clsx1qvp800gg356x5dgz241v" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Select all the actions that could be considered as plagiarism:&amp;nbsp;</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clsx1qvp900gh356x18nxe0tn</correctResponsePattern>
+    <correctResponsePattern>choice_clsx1qvp900gk356x2tf6593a</correctResponsePattern>
+    <correctResponsePattern>choice_clsx1sh1500hk356x493qktyq</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clsx1qvp900gh356x18nxe0tn</id>
+    <description lang="en-US">Combining phrases from several sources into a single paragraph without acknowledging the original sources</description>
+  </component>
+    <component>
+    <id>choice_clsx1qvp900gj356x5af8mznb</id>
+    <description lang="en-US">Paraphrasing a named author and referencing their work</description>
+  </component>
+    <component>
+    <id>choice_clsx1qvp900gk356x2tf6593a</id>
+    <description lang="en-US">Citing an extract from a work with no quotations around it.</description>
+  </component>
+    <component>
+    <id>choice_clsx1qvp900gi356xdash2he4</id>
+    <description lang="en-US">Including a fact or a quote by an author and noting who said it and when it was said.</description>
+  </component>
+    <component>
+    <id>choice_clsx1sh1500hk356x493qktyq</id>
+    <description lang="en-US">Inserting a paragraph from a peers&amp;#39; essay into the body of your own work just to finish on time.</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/pDWNFoEhzIKxKM4pDGPLY22ueB2_X7Wg/clsx1tfbc00i1356xahcabdqa" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What is an AI Black Box?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_club2iprq0002356xqimy29t0</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clsx1tfbf00i2356xxjpb53zh</id>
+    <description lang="en-US">The AI Black Box refers to how AI first appeared in recording anomalies on planes in their black boxes.</description>
+  </component>
+    <component>
+    <id>choice_club2iprq0002356xqimy29t0</id>
+    <description lang="en-US">The AI Black Box refers to how most AI has hidden inner workings and resources that the user cannot examine.</description>
+  </component>
+    <component>
+    <id>choice_clsx1ua2j00i4356xx2cw8hpo</id>
+    <description lang="en-US">The AI Black box refers to how AIs are developed independently in a black box computer environment and never interact or share knowledge.</description>
+  </component>
+    <component>
+    <id>choice_clsx1ui8x00i5356x636hwemo</id>
+    <description lang="en-US">The AI Black Box is a reference to how AI always provides its sources and learning history when prompted with complete accuracy allowing for its usage in authoring.</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/RMI2icHge7DPTQCiRaVdMNep3qvbnmXp" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial /blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://gNBcLrgrDv3ccHHoLjmwm0JxeootPzfD_rise/XLAEVtEjwK2B_kw4eW9xL-IXBcabSYNN" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
